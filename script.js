@@ -278,6 +278,13 @@ const memories = [
     },
    
    {
+        type: "image",
+        src: "assets/photos/Photo41.jpg",
+        title: "One of our best memories",
+        caption: "HEHEHEE"
+    },
+   
+   {
         type: "video",
         src: "assets/video/Video5.mp4",
         title: "One of our best memories",
