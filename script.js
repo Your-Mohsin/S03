@@ -282,6 +282,27 @@ const memories = [
         src: "assets/video/Video5.mp4",
         title: "One of our best memories",
         caption: "Lol"
+    },
+
+   {
+        type: "image",
+        src: "assets/photos/Photo39.jpg",
+        title: "One of our best memories",
+        caption: "👍"
+    },
+
+   {
+        type: "image",
+        src: "assets/photos/Photo40.jpg",
+        title: "One of our best memories",
+        caption: "Accha"
+    },
+   
+   {
+        type: "video",
+        src: "assets/video/Video6.mp4",
+        title: "One of our best memories",
+        caption: "Cool😎"
     }
 ];
 
